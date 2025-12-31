@@ -1,0 +1,44 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens */
+:root {
+  --lavender: #ebebff;
+  --velvet-orchid: #711c91;
+  --vivid-orchid: #ea00d9;
+  --strong-cyan: #0abdc6;
+  --regal-navy: #133e7c;
+  --prussian-blue: #091833;
+
+  --bg: var(--prussian-blue);
+  --surface: #0c1b3a;
+  --surface-2: #102552;
+  --text: var(--lavender);
+  --muted: rgba(235, 235, 255, 0.7);
+  --stroke: rgba(235, 235, 255, 0.14);
+
+  --accent: var(--strong-cyan);
+  --accent-2: var(--vivid-orchid);
+
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+html,
+body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "BiSound (beta)",
+  "short_name": "BiSound",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#091833",
+  "theme_color": "#091833",
+  "icons": []
+}
